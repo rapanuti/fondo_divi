@@ -1,0 +1,18 @@
+
+.tunnel-hero{
+  position: relative;
+  min-height: 600px; /* Ajusta altura mínima */
+  background-image: url('https://tusitio.com/uploads/2025/08/fondo-bokeh.jpg');
+  background-size: cover;     /* cubre toda la sección */
+  background-position: center right; /* alinea luces a la derecha */
+  background-repeat: no-repeat;
+  background-color: #000;     /* fallback oscuro */
+  overflow: hidden;
+}
+
+/* Para que el contenido quede encima siempre */
+.tunnel-hero .et_pb_row,
+.tunnel-hero .et_pb_module{
+  position: relative;
+  z-index: 2;
+}
